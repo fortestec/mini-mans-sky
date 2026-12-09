@@ -1,0 +1,6 @@
+{
+  "name": "AstroPixel",
+  "description": "Exploração espacial procedural em pixel art 2D top-down com planetas infinitos, biomas, mineração e controles otimizados para Android e navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
